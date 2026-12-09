@@ -1,0 +1,16 @@
+@media (prefers-reduced-motion: no-preference) {
+  .intro {
+    animation: enter 480ms ease-out both;
+  }
+
+  .artwork {
+    animation-delay: 90ms;
+  }
+}
+
+@keyframes enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
